@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+  <style>
+    body{
+      margin:0;
+      font-family:Arial;
+      background:#0f0f0f;
+      color:white;
+    }
+
+    /* Header */
+    .header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:10px 20px;
+      background:#202020;
+      position:sticky;
+      top:0;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+      color:red;
+    }
+
+    .search-box input{
+      width:400px;
+      padding:10px;
+      border:none;
+      border-radius:20px;
+      background:#121212;
+      color:white;
+    }
+
+    /* Videos */
+    .videos{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:20px;
+      padding:20px;
+    }
+
+    .card{
+      background:#181818;
+      border-radius:15px;
+      overflow:hidden;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.03);
+    }
+
+    .card img{
+      width:100%;
+      display:block;
+    }
+
+    .info{
+      padding:10px;
+    }
+
+    .title{
+      font-size:18px;
+      font-weight:bold;
+      margin-bottom:5px;
+    }
+
+    .channel{
+      color:gray;
+      font-size:14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">YouTube</div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Qidirish...">
+    </div>
+  </div>
+
+  <!-- Video cards -->
+  <div class="videos">
+
+    <div class="card">
+      <div class="info">
+        <div class="title">Eng zo‘r video 😎</div>
+        <div class="channel">Aziz Gamer • 1 mln views</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="info">
+        <div class="title">CS2 Highlights 🔥</div>
+        <div class="channel">Pro Player • 500k views</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="info">
+        <div class="title">Funny Moments 😂</div>
+        <div class="channel">Funny TV • 2 mln views</div>
+      </div>
+    </div>
+
+  </div>
+
+
+</body>
+</html>
